@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projetos - Casos de Teste</title>
+<link rel="stylesheet" href="css/projetos.css">
+</head>
+<body>
+
+<nav class="menu">
+  <a href="index.html">Início</a>
+  <a href="sobre.html">Sobre Mim</a>
+  <a href="formacao.html">Formação</a>
+  <a href="projetos.html">Projetos</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+<main class="conteudo">
+
+  
+  <section class="caixa-projeto">
+
+   
+    <div class="teste-texto">
+      <h2>Caso de Teste 1 – Login válido no SauceDemo</h2>
+      <p><strong>Test Case ID:</strong> TC-SAUCE-001</p>
+      <p><strong>Título:</strong> Login válido no SauceDemo</p>
+      <p><strong>Objetivo:</strong> Validar que o usuário consegue acessar o sistema com credenciais corretas.</p>
+      <p><strong>Pré-condição:</strong> Ter acesso ao site 
+        <a href="https://www.saucedemo.com/" target="_blank">https://www.saucedemo.com/</a> 
+        e usuário <code>standard_user</code> já cadastrado.
+      </p>
+
+      <h3>Dados de Teste:</h3>
+      <ul>
+        <li>Usuário: <code>standard_user</code></li>
+        <li>Senha: <code>secret_sauce</code></li>
+      </ul>
+
+      <h3>Passos:</h3>
+      <ol>
+        <li>Acessar o site</li>
+        <li>Inserir usuário "standard_user"</li>
+        <li>Inserir senha "secret_sauce"</li>
+        <li>Clicar no botão Login</li>
+      </ol>
+
+      <h3>Resultado esperado:</h3>
+      <ul>
+        <li>Usuário é redirecionado para a página de produtos (<code>/inventory.html</code>).</li>
+        <li>Lista de produtos exibida corretamente.</li>
+      </ul>
+
+      <p><strong>Prioridade:</strong> Alta</p>
+      <p><strong>Severidade:</strong> Alta</p>
+    </div>
+
+    
+    <div class="teste-imagem">
+      <img src="imagens/login1.jpg" alt="Tela de Login">
+      <img src="imagens/senha1.jpg" alt="Senha digitada">
+      <img src="imagens/inventory1.jpg" alt="Página de inventário">
+    </div>
+
+  </section>
+
+
+  
+  <section class="caixa-projeto">
+
+    
+    <div class="teste-texto">
+      <h2>Caso de Teste 2 – Adicionar produto ao carrinho no DemoBlaze</h2>
+      <p><strong>Test Case ID:</strong> TC-DEMO-002</p>
+      <p><strong>Título:</strong> Adicionar produto ao carrinho no DemoBlaze</p>
+      <p><strong>Objetivo:</strong> Validar que é possível adicionar um produto ao carrinho de compras.</p>
+      <p><strong>Pré-condição:</strong> Ter acesso ao site 
+        <a href="https://www.demoblaze.com/" target="_blank">https://www.demoblaze.com/</a>.
+      </p>
+
+      <h3>Dados de Teste:</h3>
+      <ul>
+        <li>Produto: <code>Samsung Galaxy S6</code></li>
+      </ul>
+
+      <h3>Passos:</h3>
+      <ol>
+        <li>Acessar o site</li>
+        <li>Selecionar o produto "Samsung Galaxy S6"</li>
+        <li>Clicar no botão "Add to cart"</li>
+      </ol>
+
+      <h3>Resultado esperado:</h3>
+      <ul>
+        <li>Mensagem de confirmação exibida: <code>Product added</code>.</li>
+        <li>Produto aparece listado no carrinho.</li>
+      </ul>
+
+      <p><strong>Prioridade:</strong> Média</p>
+      <p><strong>Severidade:</strong> Alta</p>
+    </div>
+
+    
+    <div class="teste-imagem">
+      <img src="imagens/telainicio2.jpg" alt="Tela inicial DemoBlaze">
+      <img src="imagens/add2.jpg" alt="Adicionar produto ao carrinho">
+      <img src="imagens/added2.jpg" alt="Mensagem de confirmação">
+    </div>
+
+  </section>
+
+</main>
+
+</body>
+</html>
